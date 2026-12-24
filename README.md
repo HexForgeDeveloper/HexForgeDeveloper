@@ -17,6 +17,22 @@
 
 <br>
 
+## Featured Project · Hex Workbench
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/HexForgeDeveloper/HexWorkbench"><img src="https://raw.githubusercontent.com/HexForgeDeveloper/HexWorkbench/main/docs/screenshots/hex-workbench.png" alt="Hex Workbench – Unreal Engine developer workspace with Output and Codex Chat" width="100%"></a>
+      <h3><a href="https://github.com/HexForgeDeveloper/HexWorkbench">Hex Workbench</a></h3>
+      <p>One workspace for Unreal Engine environment setup, project and plugin builds, automation tests, runtime logs, diagnostics, and optional Codex assistance.</p>
+      <p><code>C#</code> <code>.NET 10</code> <code>WinForms</code> <code>Unreal Engine</code> <code>MCP</code></p>
+      <sub>Open-source experimental preview · MIT License · <a href="https://github.com/HexForgeDeveloper/HexWorkbench">Explore the repository</a></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 ## Unreal Engine editor toolkit
 
 Explore nine tools from [Tools-Project](https://github.com/HexForgeDeveloper/Tools-Project). The source collection is available in [Tools-Plugins](https://github.com/HexForgeDeveloper/Tools-Plugins).
